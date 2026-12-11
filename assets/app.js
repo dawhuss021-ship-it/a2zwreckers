@@ -10,7 +10,7 @@
          instead, so nobody is ever told a message went through
          when it didn't.
          ============================================================ */
-      var FORM_ENDPOINT = "https://formspree.io/f/REPLACE_WITH_A2Z_FORM_ID";
+      var FORM_ENDPOINT = "https://formspree.io/f/moewejgv";
 
       var PHONE_DISPLAY = "0434 900 674";
       var PHONE_TEL = "tel:+61434900674";
@@ -1063,7 +1063,13 @@
               form.reset();
               showStatus("ok", "Thanks " + name.split(" ")[0] + " — we've got your details and we'll call you back shortly with your offer. If it's urgent, call us on <a href='" + PHONE_TEL + "'>" + PHONE_DISPLAY + "</a>.");
             } else {
-              showStatus("warn", "Something went wrong sending that. Please call us on <a href='" + PHONE_TEL + "'>" + PHONE_DISPLAY + "</a> and we'll sort your quote over the phone.");
+              /* Refused by Formspree: show its real error when it gives one. */
+              return res.json().then(function (d) {
+                var msg = d && d.errors && d.errors[0] && d.errors[0].message;
+                showStatus("warn", (msg ? "Formspree said: " + msg + " - " : "Something went wrong sending that. ") + "Please call us on <a href='" + PHONE_TEL + "'>" + PHONE_DISPLAY + "</a> and we'll sort your quote over the phone.");
+              }).catch(function () {
+                showStatus("warn", "Something went wrong sending that. Please call us on <a href='" + PHONE_TEL + "'>" + PHONE_DISPLAY + "</a> and we'll sort your quote over the phone.");
+              });
             }
           })
           .catch(function () {
