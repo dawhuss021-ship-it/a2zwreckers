@@ -896,7 +896,7 @@
       }
 
       function viewArea(s) {
-        document.title = "Car Removal " + s.name + " " + s.postcode + " | Cash for Cars — A2Z Wreckers";
+        document.title = "Car Removal " + s.name + " " + s.postcode + " | Cash for Cars, Scrap Car Removal — Free Towing | A2Z Wreckers";
         var nearby = SUBURBS.filter(function (x) { return x.region === s.region && x.slug !== s.slug; }).slice(0, 10);
         var photo = PHOTOS[(SUBURBS.indexOf(s) % PHOTOS.length)];
         return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › <a href="#/areas">Areas</a> › ' + s.name + "</div>" +
