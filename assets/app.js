@@ -1044,9 +1044,15 @@
         e.preventDefault();
         var name = form.elements.name.value.trim();
         var phone = form.elements.phone.value.trim();
+        var email = form.elements.email.value.trim();
         var vehicle = form.elements.vehicle.value.trim();
         if (!name || !phone || !vehicle) {
           showStatus("warn", "We need your name, phone number and the vehicle details to give you an offer — those three are the minimum.");
+          return;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          showStatus("warn", "Please add a valid email address so we can reply to you by email.");
+          form.elements.email.focus();
           return;
         }
         if (FORM_ENDPOINT.indexOf("REPLACE_WITH") !== -1) {
