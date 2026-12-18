@@ -900,7 +900,7 @@
         var a = s.slug === "kwinana" ? "Kwinana" : (s.slug === "perth" ? "Perth" : s.name);
         var i = text.indexOf(a);
         if (i < 0) return text;
-        return text.slice(0, i) + '<!-- wiki-suburb-link --><a href="' + s.wiki + '" target="_blank" rel="noopener">' + a + "</a>" + text.slice(i + a.length);
+        return text.slice(0, i) + '<!-- wiki-suburb-link --><a href="' + s.wiki + '" target="_blank" rel="noopener" title="' + a + ' on Wikipedia">' + a + "</a>" + text.slice(i + a.length);
       }
 
       function viewArea(s) {
