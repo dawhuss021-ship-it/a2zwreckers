@@ -807,7 +807,7 @@
         return "" +
         '<section class="hero"><img class="bg" src="' + PHOTOS[0].src + '" alt="' + PHOTOS[0].alt + '" /><div class="scrim"></div>' +
           '<div class="wrap hero-in"><span class="where">Based in Cardup · Covering all of Perth</span>' +
-          "<h1>We buy &amp; remove unwanted vehicles</h1>" +
+          "<h1>Scrap car removal &amp; cash for cars in Perth</h1>" +
           "<p>Scrap cars, trucks, 4x4s, vans, buses, machinery, boats, caravans and scrap metal — if it's taking up space at your place, we'll pay you cash for it and tow it away free. One call, one visit, gone.</p>" +
           '<div class="cta-row">' + callBtn() + '<button class="btn btn-ghost" type="button" data-open-form>' + ICON_MAIL + "Get a quote by email</button></div></div>" +
           '<div class="hero-facts"><div class="wrap">' +
