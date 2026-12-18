@@ -1095,7 +1095,7 @@
           });
       });
 
-      /* Footer WhatsApp/Maps fallback for older static pages */
-      (function(){try{var f=document.querySelector("footer");if(f&&!f.querySelector('a[href*="wa.me"]')){var p=document.createElement("p");p.innerHTML='<a href="https://wa.me/61434900674?text=Hi%2C%20I%20have%20a%20vehicle%20I%20need%20removed%20%E2%80%94%20can%20you%20help%3F" target="_blank" rel="noopener" aria-label="Message A2Z Wreckers on WhatsApp">WhatsApp us</a> \u00b7 <a href="https://www.google.com/maps/search/?api=1&query=A2Z+Wreckers+Norman+Road+Cardup+WA+6122" target="_blank" rel="noopener" aria-label="Find A2Z Wreckers on Google Maps">Find us on Google Maps</a>';var g=f.querySelector(".footer-grid>div")||f;if(g&&g.appendChild)g.appendChild(p);}}catch(e){}})();
+      /* Footer Maps fallback for older static pages */
+      (function(){try{var f=document.querySelector("footer");if(f&&!f.querySelector('a[href*="google.com/maps"]')){var p=document.createElement("p");p.innerHTML='<a href="https://www.google.com/maps/search/?api=1&query=A2Z+Wreckers+Norman+Road+Cardup+WA+6122" target="_blank" rel="noopener" aria-label="Find A2Z Wreckers on Google Maps">Find us on Google Maps</a>';var g=f.querySelector(".footer-grid>div")||f;if(g&&g.appendChild)g.appendChild(p);}}catch(e){}})();
       render();
     
