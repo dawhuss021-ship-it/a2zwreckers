@@ -1133,7 +1133,7 @@
     document.getElementById('christmas-popup-close').addEventListener('click',close);
     wrap.addEventListener('click',function(ev){ if(ev.target===wrap)close(); });
     document.addEventListener('keydown',function(ev){ if(ev.key==='Escape')close(); });
-    setTimeout(close,10000);
+    setTimeout(close,15000);
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(show,600);});
   else setTimeout(show,600);
