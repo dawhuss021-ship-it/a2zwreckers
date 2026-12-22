@@ -135,8 +135,8 @@
           note: "Armadale is the hub of the south-east corridor — from the Jull Street shops and the station precinct to the newer estates climbing the hills, we collect vehicles right across Armadale.",
           contact: "Whether it's a Commodore that's failed its last rego inspection or a second car the kids left behind when they moved out, we make it easy. Phone 0434 900 674, tell us the car and the street, and we'll give you an honest offer straight away. We work around your hours — early morning before work or after you get home, we'll fit in." },
         { slug: "kelmscott", name: "Kelmscott", postcode: "6111", region: "south", wiki: "https://en.wikipedia.org/wiki/Kelmscott,_Western_Australia",
-          note: "Kelmscott sits where Albany Highway meets the hills — older homes on big blocks, plenty of carports hiding cars that stopped being worth fixing a long time ago.",
-          contact: "Kelmscott locals, if there's a car under the carport that you walk past every day thinking 'I really need to deal with that' — today's the day. Give us a bell on 0434 900 674. We'll ask what it is, where it's parked, and give you a cash price then and there. Hills-edge driveways don't scare us; the tilt tray does the hard work." },
+          note: "Kelmscott sits where Albany Highway meets the hills — older homes on big blocks, plenty of carports hiding cars that stopped being worth fixing a long time ago. From the streets around Kelmscott Plaza and the station to the bigger blocks towards Clifton Hills and Mt Nasura, we collect sedans, wagons, utes and 4WDs that have sat out a few winters — flat tyres, dead batteries and expired rego included.",
+          contact: "Kelmscott locals, if there's a car under the carport that you walk past every day thinking 'I really need to deal with that' — today's the day. Give us a bell on 0434 900 674. We'll ask what it is, where it's parked, and give you a cash price then and there. Hills-edge driveways don't scare us; the tilt tray does the hard work. Have photo ID and any ownership papers ready, clear personal gear out of the cabin, and tell us about steep driveways, locked gates or a car boxed in behind a boat or caravan so we bring the right gear first trip. We run Kelmscott together with nearby <a href=\"#/area/armadale\">Armadale</a>, <a href=\"#/area/gosnells\">Gosnells</a> and <a href=\"#/area/maddington\">Maddington</a> pickups, so scheduling is usually straightforward Monday to Saturday." },
         { slug: "gosnells", name: "Gosnells", postcode: "6110", region: "south", wiki: "https://en.wikipedia.org/wiki/Gosnells,_Western_Australia",
           note: "Gosnells is one of our busiest suburbs — big residential area, lots of older vehicles, and plenty of rental properties where a tenant has left a car behind. Albany Highway runs straight through and so do we.",
           contact: "Landlords and property managers in Gosnells: an abandoned car on a vacant rental is a problem we solve fast, and we'll help with the paperwork side. Homeowners, same deal — call 0434 900 674, tell us what you're looking at, and we'll give you a price and a pickup time. Cash paid, car gone, problem over." },
@@ -250,8 +250,8 @@
           note: "Beckenham's a small, older suburb near the Kenwick Link — quiet streets, generous blocks, and a fair share of long-term 'spare' cars that have become permanent fixtures.",
           contact: "Beckenham's blocks are big enough to hide a dead car for years — until you want the space for a shed, a granny flat or just your weekends back. Ring 0434 900 674 and tell us what's parked where. We'll give you a cash price over the phone and bring the truck out; flat tyres and missing keys are all part of a normal day for us." },
         { slug: "maddington", name: "Maddington", postcode: "6109", region: "central", wiki: "https://en.wikipedia.org/wiki/Maddington,_Western_Australia",
-          note: "Maddington has a big industrial area along Kelvin Road plus sprawling residential streets. We do both kinds of work here: workshop clear-outs and driveway pickups.",
-          contact: "Kelvin Road workshops: if dead customer cars or parts vehicles are piling up out the back, we can clear the lot and put cash in the till instead of rent on wasted space. Residents, same offer at home. Call 0434 900 674, list what you've got, and we'll price the whole lot in one conversation." },
+          note: "Maddington has a big industrial area along Kelvin Road plus sprawling residential streets. We do both kinds of work here: workshop clear-outs and driveway pickups. Between Albany Highway, Tonkin Highway and the streets around Maddington Central, the jobs range from a single dead ute at home to rows of customer cars a workshop needs gone before the lease inspection.",
+          contact: "Kelvin Road workshops: if dead customer cars or parts vehicles are piling up out the back, we can clear the lot and put cash in the till instead of rent on wasted space. Residents, same offer at home. Call 0434 900 674, list what you've got, and we'll price the whole lot in one conversation. For a home pickup, photo ID and proof of ownership are all we need on the day; workshops just need the owner's go-ahead for each vehicle. Keys help but locked, keyless and wheel-less cars still load by winch. Maddington pairs with <a href=\"#/area/kenwick\">Kenwick</a>, <a href=\"#/area/gosnells\">Gosnells</a> and <a href=\"#/area/kelmscott\">Kelmscott</a> on our south-eastern run." },
         { slug: "kenwick", name: "Kenwick", postcode: "6107", region: "central", wiki: "https://en.wikipedia.org/wiki/Kenwick,_Western_Australia",
           note: "Kenwick's industrial pockets and semi-rural edges along Welshpool Road produce exactly our kind of work — old utes, machinery, and cars that have been sitting on blocks, literally.",
           contact: "Got a Kenwick property where the vehicles outnumber the working ones? Let's fix the ratio. Call 0434 900 674 and walk us through what's there — cars, utes, that forklift that hasn't forked anything in years. We'll price it all, pay cash, and clear it in one organised visit. You might be surprised what the pile's worth." },
@@ -904,7 +904,7 @@
       }
 
       function viewArea(s) {
-        document.title = "Car Removal " + s.name + " " + s.postcode + " | Cash for Cars, Scrap Car Removal — Free Towing | A2Z Wreckers";
+        document.title = ({"kelmscott":"Cash for Cars Kelmscott 6111 | Scrap Car Removal, Free Towing | A2Z Wreckers","maddington":"Cash for Cars Maddington 6109 | Scrap Car Removal, Free Towing | A2Z Wreckers"}[s.slug]) || ("Car Removal " + s.name + " " + s.postcode + " | Cash for Cars, Scrap Car Removal — Free Towing | A2Z Wreckers");
         var nearby = SUBURBS.filter(function (x) { return x.region === s.region && x.slug !== s.slug; }).slice(0, 10);
         var photo = PHOTOS[(SUBURBS.indexOf(s) % PHOTOS.length)];
         return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › <a href="#/areas">Areas</a> › ' + s.name + "</div>" +
@@ -1098,7 +1098,6 @@
       /* Footer Maps fallback for older static pages */
       (function(){try{var f=document.querySelector("footer");if(f&&!f.querySelector('a[href*="google.com/maps"]')){var p=document.createElement("p");p.innerHTML='<a href="https://www.google.com/maps/search/?api=1&query=A2Z+Wreckers+Norman+Road+Cardup+WA+6122" target="_blank" rel="noopener" aria-label="Find A2Z Wreckers on Google Maps">Find us on Google Maps</a>';var g=f.querySelector(".footer-grid>div")||f;if(g&&g.appendChild)g.appendChild(p);}}catch(e){}})();
       render();
-    
 
 /* Christmas closure popup 2026 — auto-expires 6 Jan 2027. Remove after 6 Jan: delete this block (A2Z: end of assets/app.js; Neerabup: inline block in index.html; CBD: /assets/christmas-popup.js + script tag). */
 (function(){
@@ -1139,3 +1138,4 @@
   else setTimeout(show,600);
 })();
 
+    
