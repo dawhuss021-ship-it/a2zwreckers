@@ -3,10 +3,26 @@
 <meta name="robots" content="noindex">
 <title>Page not found | A2Z Wreckers</title>
 <style>body{margin:0;background:#14161a;color:#f5f6f8;font-family:Arial,sans-serif;text-align:center;padding:60px 20px}
-a{color:#ff7a1a}.btn{display:inline-block;margin:12px 6px;padding:14px 26px;border-radius:8px;text-decoration:none;font-weight:700}
-.call{background:#e85d04;color:#fff}.home{border:2px solid #e85d04}</style></head>
+a{color:#f5c400}.btn{display:inline-block;margin:12px 6px;padding:14px 26px;border-radius:8px;text-decoration:none;font-weight:700}
+.call{background:#f5c400;color:#fff}.home{border:2px solid #f5c400}
+      /* Yellow/black/white + hero form + sticky mobile bar (22 Dec 2026 brief) */
+      .btn-call,.hicon-call,.hero .where{color:#14161a}
+      .hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:34px;align-items:center}
+      @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+      .hero-quote{background:var(--surface);color:var(--ink);border-radius:16px;padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+      .hero-quote h2{font-size:30px;margin-bottom:6px}.hero-quote p{color:var(--muted);font-size:15.5px;margin:0 0 14px}
+      .hero-quote form{display:grid;gap:10px}.hero-quote label{display:grid;gap:4px;font-weight:600;font-size:14.5px}
+      .hero-quote input,.hero-quote select{font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+      .sticky-bar{display:none}
+      @media(max-width:760px){.sticky-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bar-bg);border-top:2px solid var(--accent)}
+      .sticky-bar a,.sticky-bar button{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:10px;font:inherit;font-weight:800;text-decoration:none;cursor:pointer;border:0}
+      .sticky-call{background:var(--accent);color:#14161a}.sticky-quote{background:#fff;color:#14161a}
+      body{padding-bottom:82px}}
+      .heavy{background:#14161a;color:#fff;border-radius:16px;padding:30px}.heavy h2{color:#f5c400}.heavy p{color:#e8eaee;max-width:70ch}
+      .review-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}.stars{color:#b58900;font-size:26px;letter-spacing:3px}
+    </style></head>
 <body><img src="/assets/photo3-yard-wide.webp" alt="A2Z Wreckers yard in Cardup" style="max-width:640px;width:100%;border-radius:12px">
 <h1>That page has been towed away</h1><p>The page you're looking for has moved or no longer exists.</p>
 <p><a class="btn call" href="tel:+61434900674">Call 0434 900 674</a>
 <a class="btn home" href="/">Back to home</a></p>
-<p>A2Z Wreckers — free towing, instant cash offer, Cardup &amp; all Perth suburbs.</p></body></html>
+<p>A2Z Wreckers — free towing, instant cash offer, Cardup &amp; all Perth suburbs.</p><div class="sticky-bar"><a class="sticky-call" href="tel:+61434900674">Call 0434 900 674</a><button class="sticky-quote" type="button" data-open-form>Get a Quote</button></div></body></html>
