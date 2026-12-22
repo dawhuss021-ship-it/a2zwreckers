@@ -82,7 +82,15 @@
         { slug: "free-towing", name: "Free Towing",
           short: "Every vehicle we buy is towed away free. No exceptions.",
           body: "Towing is where a good offer quietly turns into a bad one with some buyers — a fee here, a charge there. With us it's simple: if we buy your vehicle, we tow it away free. The offer we make on the phone is the amount you get, and the truck, the driver and the loading are all on us.",
-          points: ["Free towing on every vehicle we buy", "Tilt-tray loading — no dragging or damage to your driveway", "The phone offer is the amount you receive", "Perth metro and the rural fringe"] }
+          points: ["Free towing on every vehicle we buy", "Tilt-tray loading — no dragging or damage to your driveway", "The phone offer is the amount you receive", "Perth metro and the rural fringe"] },
+        { slug: "free-car-removal", name: "Free Car Removal Perth",
+          short: "Free collection across Perth & Peel — cash paid, no towing charges.",
+          body: "Free car removal means exactly that at A2Z Wreckers: we come to you anywhere in Perth metro or Peel, pay you cash for the vehicle, and tow it away at no charge. There is no call-out fee, no loading fee and nothing deducted from the offer we make on the phone. Driveways in Armadale, acreage in Serpentine, apartment car parks in the city — if the vehicle is complete and yours to sell, collection is free.",
+          points: ["No towing, call-out or loading charges — ever", "Cash offer agreed on the phone is cash received", "Running, damaged, unregistered or written off", "Perth metro and Peel, Mon–Sat 7am–7pm"] },
+        { slug: "car-wreckers", name: "Car Wreckers Perth",
+          short: "Perth car wreckers based in Cardup — whole vehicles bought and recycled.",
+          body: "As Perth car wreckers based on Norman Road in Cardup, we buy whole vehicles of every make and condition, collect them free, and process them properly at our yard: fluids drained and handled safely, batteries removed for recycling, and metal returned to the recycling stream. We buy cars, utes, 4x4s, vans, trucks, buses, boats, caravans and machinery. One thing we do not do is sell parts to the public — whole vehicles only, bought for cash.",
+          points: ["Whole vehicles bought for cash, any condition", "Fluids and batteries handled for recycling", "Free collection across Perth and Peel", "We buy vehicles — we do not sell parts"] },
       ];
 
       var MAKES = [
@@ -105,7 +113,13 @@
         { slug: "subaru", name: "Subaru", models: "Forester, Outback, Impreza, Liberty, XV",
           body: "Foresters and Outbacks are everywhere south of the river, and we collect plenty of them — head-gasket jobs, CVT troubles, hail damage and write-offs included. Whatever Subaru you've got and whatever's wrong with it, we'll give you a straight cash offer and come and get it." },
         { slug: "kia", name: "Kia", models: "Cerato, Rio, Sportage, Sorento, Carnival",
-          body: "Kias have flooded Perth's roads over the last fifteen years, which means plenty are now reaching the end of their run. Ceratos, Rios, Sportages, Sorentos and Carnivals — running or not, damaged or deregistered — we buy them for cash and remove them free." }
+          body: "Kias have flooded Perth's roads over the last fifteen years, which means plenty are now reaching the end of their run. Ceratos, Rios, Sportages, Sorentos and Carnivals — running or not, damaged or deregistered — we buy them for cash and remove them free." }        ,
+        { slug: "volkswagen", name: "Volkswagen", models: "Golf, Polo, Tiguan, Amarok, Transporter, Passat",
+          body: "Volkswagens hold their value well — until a DSG gearbox, timing chain or electrical fault turns a Golf or Tiguan into an expensive driveway ornament. Amarok utes that have worked hard and Transporters at the end of fleet life are regular pickups for us too. We buy Volkswagens in any condition across Perth, pay cash on collection, and tow free." },
+        { slug: "bmw", name: "BMW", models: "3 Series, 5 Series, X3, X5, 1 Series, X1",
+          body: "A BMW repair quote can end a car's life faster than any accident. When a 3 Series, X5 or 1 Series needs more spent on it than it is worth, we will price it honestly as a complete vehicle and collect it free. Accident-damaged, unregistered, not running or simply unwanted — cash paid before it goes on the truck." },
+        { slug: "mercedes-benz", name: "Mercedes-Benz", models: "C-Class, E-Class, A-Class, GLC, Sprinter, Vito",
+          body: "From C-Class sedans with electrical gremlins to Sprinter and Vito vans at the end of a hard working life, we buy Mercedes-Benz vehicles across Perth in any condition. Tell us the model, year and what has failed, and we will give you a firm cash offer on the phone — collection is free, and you are paid before we load up." }
       ];
 
       /* Every suburb below carries its OWN contact write-up, written for
@@ -136,7 +150,7 @@
           contact: "Whether it's a Commodore that's failed its last rego inspection or a second car the kids left behind when they moved out, we make it easy. Phone 0434 900 674, tell us the car and the street, and we'll give you an honest offer straight away. We work around your hours — early morning before work or after you get home, we'll fit in." },
         { slug: "kelmscott", name: "Kelmscott", postcode: "6111", region: "south", wiki: "https://en.wikipedia.org/wiki/Kelmscott,_Western_Australia",
           note: "Kelmscott sits where Albany Highway meets the hills — older homes on big blocks, plenty of carports hiding cars that stopped being worth fixing a long time ago. From the streets around Kelmscott Plaza and the station to the bigger blocks towards Clifton Hills and Mt Nasura, we collect sedans, wagons, utes and 4WDs that have sat out a few winters — flat tyres, dead batteries and expired rego included.",
-          contact: "Kelmscott locals, if there's a car under the carport that you walk past every day thinking 'I really need to deal with that' — today's the day. Give us a bell on 0434 900 674. We'll ask what it is, where it's parked, and give you a cash price then and there. Hills-edge driveways don't scare us; the tilt tray does the hard work. Have photo ID and any ownership papers ready, clear personal gear out of the cabin, and tell us about steep driveways, locked gates or a car boxed in behind a boat or caravan so we bring the right gear first trip. We run Kelmscott together with nearby <a href=\"#/area/armadale\">Armadale</a>, <a href=\"#/area/gosnells\">Gosnells</a> and <a href=\"#/area/maddington\">Maddington</a> pickups, so scheduling is usually straightforward Monday to Saturday." },
+          contact: "Kelmscott locals, if there's a car under the carport that you walk past every day thinking 'I really need to deal with that' — today's the day. Give us a bell on 0434 900 674. We'll ask what it is, where it's parked, and give you a cash price then and there. Hills-edge driveways don't scare us; the tilt tray does the hard work. Have photo ID and any ownership papers ready, clear personal gear out of the cabin, and tell us about steep driveways, locked gates or a car boxed in behind a boat or caravan so we bring the right gear first trip. We run Kelmscott together with nearby <a href=\"/area/armadale\">Armadale</a>, <a href=\"/area/gosnells\">Gosnells</a> and <a href=\"/area/maddington\">Maddington</a> pickups, so scheduling is usually straightforward Monday to Saturday." },
         { slug: "gosnells", name: "Gosnells", postcode: "6110", region: "south", wiki: "https://en.wikipedia.org/wiki/Gosnells,_Western_Australia",
           note: "Gosnells is one of our busiest suburbs — big residential area, lots of older vehicles, and plenty of rental properties where a tenant has left a car behind. Albany Highway runs straight through and so do we.",
           contact: "Landlords and property managers in Gosnells: an abandoned car on a vacant rental is a problem we solve fast, and we'll help with the paperwork side. Homeowners, same deal — call 0434 900 674, tell us what you're looking at, and we'll give you a price and a pickup time. Cash paid, car gone, problem over." },
@@ -251,7 +265,7 @@
           contact: "Beckenham's blocks are big enough to hide a dead car for years — until you want the space for a shed, a granny flat or just your weekends back. Ring 0434 900 674 and tell us what's parked where. We'll give you a cash price over the phone and bring the truck out; flat tyres and missing keys are all part of a normal day for us." },
         { slug: "maddington", name: "Maddington", postcode: "6109", region: "central", wiki: "https://en.wikipedia.org/wiki/Maddington,_Western_Australia",
           note: "Maddington has a big industrial area along Kelvin Road plus sprawling residential streets. We do both kinds of work here: workshop clear-outs and driveway pickups. Between Albany Highway, Tonkin Highway and the streets around Maddington Central, the jobs range from a single dead ute at home to rows of customer cars a workshop needs gone before the lease inspection.",
-          contact: "Kelvin Road workshops: if dead customer cars or parts vehicles are piling up out the back, we can clear the lot and put cash in the till instead of rent on wasted space. Residents, same offer at home. Call 0434 900 674, list what you've got, and we'll price the whole lot in one conversation. For a home pickup, photo ID and proof of ownership are all we need on the day; workshops just need the owner's go-ahead for each vehicle. Keys help but locked, keyless and wheel-less cars still load by winch. Maddington pairs with <a href=\"#/area/kenwick\">Kenwick</a>, <a href=\"#/area/gosnells\">Gosnells</a> and <a href=\"#/area/kelmscott\">Kelmscott</a> on our south-eastern run." },
+          contact: "Kelvin Road workshops: if dead customer cars or parts vehicles are piling up out the back, we can clear the lot and put cash in the till instead of rent on wasted space. Residents, same offer at home. Call 0434 900 674, list what you've got, and we'll price the whole lot in one conversation. For a home pickup, photo ID and proof of ownership are all we need on the day; workshops just need the owner's go-ahead for each vehicle. Keys help but locked, keyless and wheel-less cars still load by winch. Maddington pairs with <a href=\"/area/kenwick\">Kenwick</a>, <a href=\"/area/gosnells\">Gosnells</a> and <a href=\"/area/kelmscott\">Kelmscott</a> on our south-eastern run." },
         { slug: "kenwick", name: "Kenwick", postcode: "6107", region: "central", wiki: "https://en.wikipedia.org/wiki/Kenwick,_Western_Australia",
           note: "Kenwick's industrial pockets and semi-rural edges along Welshpool Road produce exactly our kind of work — old utes, machinery, and cars that have been sitting on blocks, literally.",
           contact: "Got a Kenwick property where the vehicles outnumber the working ones? Let's fix the ratio. Call 0434 900 674 and walk us through what's there — cars, utes, that forklift that hasn't forked anything in years. We'll price it all, pay cash, and clear it in one organised visit. You might be surprised what the pile's worth." },
@@ -783,7 +797,7 @@
       }
       function suburbChips(list) {
         return '<div class="chips">' + list.map(function (s) {
-          return '<a class="chip" href="#/area/' + s.slug + '">' + s.name + "<small>" + s.postcode + "</small></a>";
+          return '<a class="chip" href="/area/' + s.slug + '">' + s.name + "<small>" + s.postcode + "</small></a>";
         }).join("") + "</div>";
       }
       function regionBlock(key) {
@@ -792,7 +806,7 @@
       }
       function servicesGrid(list) {
         return '<div class="grid services">' + list.map(function (s) {
-          return '<a class="card" href="#/service/' + s.slug + '"><h3>' + s.name + "</h3><p>" + s.short + '</p><span class="go">Find out more →</span></a>';
+          return '<a class="card" href="/service/' + s.slug + '"><h3>' + s.name + "</h3><p>" + s.short + '</p><span class="go">Find out more →</span></a>';
         }).join("") + "</div>";
       }
       function photoFigure(p) {
@@ -807,8 +821,8 @@
         return "" +
         '<section class="hero"><img class="bg" src="' + PHOTOS[0].src + '" alt="' + PHOTOS[0].alt + '" /><div class="scrim"></div>' +
           '<div class="wrap hero-in"><span class="where">Based in Cardup · Covering all of Perth</span>' +
-          "<h1>Scrap car removal &amp; cash for cars in Perth</h1>" +
-          "<p>Scrap cars, trucks, 4x4s, vans, buses, machinery, boats, caravans and scrap metal — if it's taking up space at your place, we'll pay you cash for it and tow it away free. One call, one visit, gone.</p>" +
+          "<h1>Cash for Cars Perth</h1>" +
+          "<p>Free car removal across Perth &amp; Peel. We buy cars, trucks, 4WDs, vans, buses, boats, caravans and machinery — cash offers based on condition and value, free collection, no hidden towing charges.</p>" +
           '<div class="cta-row">' + callBtn() + '<button class="btn btn-ghost" type="button" data-open-form>' + ICON_MAIL + "Get a quote by email</button></div></div>" +
           '<div class="hero-facts"><div class="wrap">' +
           "<div><strong>Free towing</strong><span>On every vehicle we buy</span></div>" +
@@ -838,7 +852,7 @@
 
         '<section class="section"><div class="wrap"><div class="section-head"><h2>Makes we buy</h2><p>All makes and models, in any condition. These are the ones we see most:</p></div>' +
           '<div class="grid makes">' + MAKES.map(function (m) {
-            return '<a class="card make-card" href="#/make/' + m.slug + '"><span class="mname">' + m.name + '</span><p>Cash for ' + m.name + " vehicles</p></a>";
+            return '<a class="card make-card" href="/make/' + m.slug + '"><span class="mname">' + m.name + '</span><p>Cash for ' + m.name + " vehicles</p></a>";
           }).join("") + "</div></div></section>" +
 
         '<section class="section"><div class="wrap"><div class="section-head"><h2>Areas we cover</h2><p>Our main hunting ground is the south around Cardup, but we cover the whole Perth metro. Find your suburb for the local details:</p></div>' +
@@ -850,9 +864,11 @@
           "<details><summary>My car isn't running and has no rego. Will you still take it?</summary><p>Absolutely. Not running, unregistered, damaged, written off — that's most of what we collect. It doesn't need to start, roll or even have keys for us to winch it onto the tray.</p></details>" +
           "<details><summary>How fast can you pick up?</summary><p>Around Cardup and the southern suburbs we can often pick up the same day. Further out, we'll arrange your pickup — usually within a couple of days.</p></details>" +
           "<details><summary>What paperwork is involved?</summary><p>Very little. You'll need photo ID and to sign a simple transfer/disposal form with us at pickup. If the car isn't in your name or you're dealing with a deceased estate or an abandoned vehicle at a rental, call us first and we'll talk you through it.</p></details>" +
+          "<details><summary>Before pickup checklist</summary><p>Remove personal belongings and e-tags, have photo ID (WA driver licence) ready, and ask us about number-plate removal and Department of Transport refund guidance for your situation.</p></details>" +
           "<details><summary>Do you sell car parts?</summary><p>No — we're a removal and wrecking service only. We buy and collect whole vehicles and scrap; we don't sell parts to the public.</p></details>" +
           "</div></div></section>" +
 
+        '<section class="section"><div class="wrap"><div class="heavy"><h2>Heavy &amp; commercial removal</h2><p>Mining machinery, trucks, buses, farm clear-outs and bulk scrap metal — high-value, heavy tilt-tray work is a core part of what we do from our Cardup yard. Fleet managers and site supervisors: one call clears dead assets and puts cash back in the business.</p><div class="cta-row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px"><a class="btn btn-call" href="tel:+61434900674">Call 0434 900 674</a><a class="btn btn-ghost" href="/service/mining-machinery-removal">Mining machinery removal</a></div></div></div></section><section class="section"><div class="wrap"><div class="section-head"><h2>Google reviews</h2></div><div class="review-box"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p><strong>5.0 on Google</strong> — A2Z Wreckers, Cardup WA. Read our Google reviews, or leave one after your pickup and tell Perth how it went.</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=A2Z+Wreckers+Norman+Road+Cardup+WA+6122" target="_blank" rel="noopener">See A2Z Wreckers on Google</a></p></div></div></section><section class="section"><div class="wrap"><div class="section-head"><h2>Before pickup checklist</h2></div><ul class="ticks"><li>Remove personal belongings, e-tags, garage remotes and number-plate covers you want to keep.</li><li>Have photo ID (WA driver licence) ready, plus proof of ownership if you have it.</li><li>Number plates: we will talk you through removal and any Department of Transport registration refund guidance for your situation.</li><li>Clear access if you can — gate open, other cars moved, dogs inside.</li></ul></div></section>' +
         talkBlock("Talk to a human about your vehicle", [
           "No call centres, no scripts — when you ring A2Z Wreckers you talk to the people who'll actually come and get your vehicle. Tell us what you've got, where it is, and what shape it's in, and we'll give you a straight answer on what it's worth to us.",
           "Prefer to write it down? Use the email button and send the quote form instead — same people, same straight answers."
@@ -861,7 +877,7 @@
 
       function viewServices() {
         document.title = "Our Services | A2Z Wreckers — Cardup, Perth WA";
-        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › Services</div>' +
+        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › Services</div>' +
           "<h1>What we remove</h1>" +
           '<p class="lead">Cars, trucks, 4x4s, vans, buses, machinery, boats, caravans and scrap metal — bought for cash and towed away free, anywhere in Perth.</p></div></section>' +
           '<section class="section"><div class="wrap">' + servicesGrid(SERVICES) + "</div></section>" +
@@ -874,7 +890,7 @@
         document.title = s.name + " Perth | A2Z Wreckers";
         var others = SERVICES.filter(function (x) { return x.slug !== s.slug; }).slice(0, 4);
         var photo = PHOTOS[(SERVICES.indexOf(s) + 1) % PHOTOS.length];
-        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › <a href="#/services">Services</a> › ' + s.name + "</div>" +
+        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="/services">Services</a> › ' + s.name + "</div>" +
           "<h1>" + s.name + "</h1>" + '<p class="lead">' + s.short + "</p></div></section>" +
           '<figure class="page-photo"><img src="' + photo.src + '" alt="' + photo.alt + '" /></figure>' +
           '<section class="section"><div class="wrap"><div class="split"><div><h2>How it works</h2><p>' + s.body + "</p></div>" +
@@ -888,7 +904,7 @@
 
       function viewAreas() {
         document.title = "Areas We Cover | A2Z Wreckers — Cardup & All Perth Suburbs";
-        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › Areas</div>' +
+        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › Areas</div>' +
           "<h1>Areas we cover</h1>" +
           '<p class="lead">We\'re based in Cardup, so the south is our main ground — but we collect right across Perth. Every suburb page below is written for that suburb, with its own local contact notes.</p></div></section>' +
           '<section class="section"><div class="wrap">' + regionBlock("south") + regionBlock("southeast") + regionBlock("central") + regionBlock("northeast") + regionBlock("north") + regionBlock("peel") +
@@ -907,7 +923,7 @@
         document.title = ({"kelmscott":"Cash for Cars Kelmscott 6111 | Scrap Car Removal, Free Towing | A2Z Wreckers","maddington":"Cash for Cars Maddington 6109 | Scrap Car Removal, Free Towing | A2Z Wreckers"}[s.slug]) || ("Car Removal " + s.name + " " + s.postcode + " | Cash for Cars, Scrap Car Removal — Free Towing | A2Z Wreckers");
         var nearby = SUBURBS.filter(function (x) { return x.region === s.region && x.slug !== s.slug; }).slice(0, 10);
         var photo = PHOTOS[(SUBURBS.indexOf(s) % PHOTOS.length)];
-        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › <a href="#/areas">Areas</a> › ' + s.name + "</div>" +
+        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="/areas">Areas</a> › ' + s.name + "</div>" +
           "<h1>Car removal in " + s.name + "</h1>" + '<p class="lead">' + wikiLink(s, s.note) + "</p></div></section>" +
           '<figure class="page-photo"><img src="' + photo.src + '" alt="' + photo.alt + '" /></figure>' +
           '<section class="section"><div class="wrap"><div class="split"><div>' +
@@ -915,7 +931,7 @@
           "<p>Scrap and damaged cars, unregistered vehicles, old utes and 4x4s, vans, trucks, buses, machinery, boats, caravans and bulk scrap metal — if it's in " + (wikiLink(s, s.note) === s.note ? wikiLink(s, s.name) : s.name) + " and you want it gone, we'll pay cash for it and tow it away free.</p>" +
           "<p>Every pickup works the same way: you call, we make a firm offer, and at the agreed time we turn up with the tilt tray, pay you, load up and leave your place tidy.</p></div>" +
           '<div><h3 style="margin-bottom:14px">Popular in ' + s.name + '</h3><ul class="ticks">' +
-          SERVICES.slice(0, 6).map(function (sv) { return '<li><a href="#/service/' + sv.slug + '">' + sv.name + "</a></li>"; }).join("") +
+          SERVICES.slice(0, 6).map(function (sv) { return '<li><a href="/service/' + sv.slug + '">' + sv.name + "</a></li>"; }).join("") +
           "</ul></div></div></div></section>" +
           talkBlock("Getting your vehicle removed in " + s.name, [s.contact]) +
           '<section class="section"><div class="wrap"><div class="section-head"><h2>Nearby suburbs we also cover</h2></div>' + suburbChips(nearby) + "</div></section>";
@@ -923,12 +939,12 @@
 
       function viewMakes() {
         document.title = "Makes We Buy | A2Z Wreckers — Perth WA";
-        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › Makes</div>' +
+        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › Makes</div>' +
           "<h1>Makes we buy</h1>" +
           '<p class="lead">All makes and models, any age, any condition. These are the badges we collect most often — if yours isn\'t listed, we almost certainly still want it.</p></div></section>' +
           '<section class="section"><div class="wrap"><div class="grid makes">' +
           MAKES.map(function (m) {
-            return '<a class="card make-card" href="#/make/' + m.slug + '"><span class="mname">' + m.name + '</span><p>' + m.models + "</p></a>";
+            return '<a class="card make-card" href="/make/' + m.slug + '"><span class="mname">' + m.name + '</span><p>' + m.models + "</p></a>";
           }).join("") + "</div></div></section>" +
           talkBlock("Got a different badge in the driveway?", [
             "European, Korean, American, Japanese — if it's a vehicle, we'll price it. Call with the make, model and year and we'll give you a cash offer on the spot."
@@ -938,20 +954,20 @@
       function viewMake(m) {
         document.title = "Cash for " + m.name + " Cars Perth | A2Z Wreckers";
         var photo = PHOTOS[(MAKES.indexOf(m) + 2) % PHOTOS.length];
-        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › <a href="#/makes">Makes</a> › ' + m.name + "</div>" +
+        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="/makes">Makes</a> › ' + m.name + "</div>" +
           "<h1>Cash for " + m.name + " vehicles</h1>" + '<p class="lead">We buy and remove: ' + m.models + " — and every other " + m.name + " besides.</p></div></section>" +
           '<figure class="page-photo"><img src="' + photo.src + '" alt="' + photo.alt + '" /></figure>' +
           '<section class="section"><div class="wrap"><p style="max-width:68ch">' + m.body + "</p>" +
           '<div class="cta-row" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">' + callBtn() + formBtn() + "</div></div></section>" +
           '<section class="section"><div class="wrap"><div class="section-head"><h2>Other makes we buy</h2></div><div class="chips">' +
           MAKES.filter(function (x) { return x.slug !== m.slug; }).map(function (x) {
-            return '<a class="chip" href="#/make/' + x.slug + '">' + x.name + "</a>";
+            return '<a class="chip" href="/make/' + x.slug + '">' + x.name + "</a>";
           }).join("") + "</div></div></section>";
       }
 
       function viewContact() {
         document.title = "Contact Us | A2Z Wreckers — 0434 900 674, Cardup WA";
-        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="#/">Home</a> › Contact</div>' +
+        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › Contact</div>' +
           "<h1>Contact A2Z Wreckers</h1>" +
           '<p class="lead">The fastest way to a cash offer is a phone call. Prefer writing? The email button opens our quote form — it never dumps you into your email app.</p></div></section>' +
           '<section class="section"><div class="wrap"><div class="split"><div>' +
@@ -971,16 +987,31 @@
           regionBlock("south") + regionBlock("southeast") + regionBlock("central") + regionBlock("northeast") + regionBlock("north") + regionBlock("peel") + "</div></section>";
       }
 
+
+      function viewSimple(title, h1, bodyHtml) {
+        document.title = title;
+        return '<section class="page-hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> \u203a ' + h1 + "</div><h1>" + h1 + '</h1></div></section><section class="section"><div class="wrap"><div style="max-width:72ch">' + bodyHtml + "</div></div></section>" + talkBlock("Talk to A2Z Wreckers", ["Call 0434 900 674, Mon\u2013Sat 7am\u20137pm, or send the quote form and we will call you back with a cash offer."]);
+      }
+      function viewFaq() {
+        return viewSimple("FAQ | A2Z Wreckers \u2014 Cash for Cars Perth", "Frequently asked questions",
+          '<div class="faq">' +
+          "<details open><summary>Before pickup checklist</summary><p>Remove personal belongings and e-tags, have photo ID (WA driver licence) ready, and ask us about number-plate removal and Department of Transport registration refund guidance.</p></details>" +
+          "<details><summary>Do you really tow for free?</summary><p>Yes. If we buy your vehicle, towing is free and nothing is deducted from the cash offer agreed on the phone.</p></details>" +
+          "<details><summary>What do you buy?</summary><p>Cars, trucks, 4WDs, vans, buses, boats, caravans, machinery, mining machinery and bulk scrap metal across Perth metro and Peel.</p></details>" +
+          "<details><summary>Do you sell car parts?</summary><p>No \u2014 whole vehicles only. We do not sell parts to the public.</p></details>" +
+          "<details><summary>What paperwork do I need?</summary><p>Photo ID and proof of ownership if you have it. We sign a simple transfer/disposal form with you at pickup.</p></details></div>");
+      }
       function viewNotFound() {
         document.title = "Page not found | A2Z Wreckers";
         return '<section class="page-hero"><div class="wrap"><h1>That page has been towed away</h1>' +
-          '<p class="lead">Sorry — we can\'t find that page. Try the <a href="#/">home page</a>, our <a href="#/services">services</a>, or just call us on <a href="' + PHONE_TEL + '">' + PHONE_DISPLAY + "</a>.</p></div></section>";
+          '<p class="lead">Sorry — we can\'t find that page. Try the <a href="/">home page</a>, our <a href="/services">services</a>, or just call us on <a href="' + PHONE_TEL + '">' + PHONE_DISPLAY + "</a>.</p></div></section>";
       }
 
       /* ============================ Router ============================ */
       function render() {
-        var hash = location.hash.replace(/^#\/?/, "");
-        var parts = hash.split("/").filter(Boolean);
+        if (location.hash && location.hash.indexOf("#/") === 0) { history.replaceState(null, "", location.hash.slice(1)); }
+        var path = location.pathname.replace(/^\//, "");
+        var parts = path.split("/").filter(Boolean);
         var html, route = "home";
         if (parts.length === 0) { html = viewHome(); }
         else if (parts[0] === "services") { html = viewServices(); route = "services"; }
@@ -999,6 +1030,9 @@
           html = mk ? viewMake(mk) : viewNotFound(); route = "makes";
         }
         else if (parts[0] === "contact") { html = viewContact(); route = "contact"; }
+        else if (parts[0] === "faq") { html = viewFaq(); route = "faq"; }
+        else if (parts[0] === "privacy") { html = viewSimple("Privacy Policy | A2Z Wreckers", "Privacy policy", "<p>A2Z Wreckers (Norman Road, Cardup WA 6122, 0434 900 674, azwreckers@gmail.com) collects only the details you send us \u2014 name, phone, email, suburb and vehicle details \u2014 to give you a quote and arrange pickup. We do not sell your details. Quote forms are processed by Formspree and delivered to our business email. To ask what we hold about you, or to have it deleted, call or email us.</p>"); route = "privacy"; }
+        else if (parts[0] === "terms") { html = viewSimple("Terms & Conditions | A2Z Wreckers", "Terms and conditions", "<p>Cash offers are based on the make, model, year, condition and location you describe, and are confirmed when we see the vehicle. Towing is free for vehicles we buy. You must be the owner, or authorised by the owner, to sell the vehicle, and photo ID is required at pickup. Hours Mon\u2013Sat 7am\u20137pm, Sunday closed. Service area Perth metro and Peel.</p>"); route = "terms"; }
         else { html = viewNotFound(); }
         app.innerHTML = html;
         document.querySelectorAll("nav.main a[data-route]").forEach(function (a) {
@@ -1007,12 +1041,12 @@
         });
         window.scrollTo(0, 0);
       }
-      window.addEventListener("hashchange", render);
+      window.addEventListener("popstate", render);
 
       /* Footer service links */
       document.getElementById("footer-services").innerHTML = SERVICES.slice(0, 8).map(function (s) {
-        return '<li><a href="#/service/' + s.slug + '">' + s.name + "</a></li>";
-      }).join("") + '<li><a href="#/services">See all services →</a></li>';
+        return '<li><a href="/service/' + s.slug + '">' + s.name + "</a></li>";
+      }).join("") + '<li><a href="/services">See all services →</a></li>';
 
       /* ============================ Quote pop-up ============================ */
       var backdrop = document.getElementById("quote-backdrop");
@@ -1053,12 +1087,12 @@
         var name = form.elements.name.value.trim();
         var phone = form.elements.phone.value.trim();
         var email = form.elements.email.value.trim();
-        var vehicle = form.elements.vehicle.value.trim();
+        var vehicle = form.elements.vehicle ? form.elements.vehicle.value.trim() : [form.elements.make && form.elements.make.value, form.elements.model && form.elements.model.value, form.elements.year && form.elements.year.value].filter(Boolean).join(" ").trim();
         if (!name || !phone || !vehicle) {
           showStatus("warn", "We need your name, phone number and the vehicle details to give you an offer — those three are the minimum.");
           return;
         }
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
           showStatus("warn", "Please add a valid email address so we can reply to you by email.");
           form.elements.email.focus();
           return;
@@ -1099,6 +1133,24 @@
       (function(){try{var f=document.querySelector("footer");if(f&&!f.querySelector('a[href*="google.com/maps"]')){var p=document.createElement("p");p.innerHTML='<a href="https://www.google.com/maps/search/?api=1&query=A2Z+Wreckers+Norman+Road+Cardup+WA+6122" target="_blank" rel="noopener" aria-label="Find A2Z Wreckers on Google Maps">Find us on Google Maps</a>';var g=f.querySelector(".footer-grid>div")||f;if(g&&g.appendChild)g.appendChild(p);}}catch(e){}})();
       render();
 
+
+      document.addEventListener("submit", function (e) {
+        var f = e.target.closest(".hero-quote-form"); if (!f) return;
+        e.preventDefault();
+        var st = f.querySelector(".hero-status"); var btn = f.querySelector("button[type=submit]");
+        if (!f.elements.name.value.trim() || !f.elements.phone.value.trim() || !f.elements.vehicle.value.trim()) {
+          st.className = "form-status hero-status show warn"; st.textContent = "We need your name, phone and vehicle details to give you an offer."; return;
+        }
+        btn.disabled = true; btn.textContent = "Sending\u2026";
+        fetch(FORM_ENDPOINT, { method: "POST", body: new FormData(f), headers: { "Accept": "application/json" } })
+          .then(function (res) { if (!res.ok) throw new Error("send failed");
+            f.reset(); st.className = "form-status hero-status show ok";
+            st.innerHTML = "Thanks \u2014 we have your details and will call you back shortly with your offer. Urgent? Call <a href='tel:+61434900674'>0434 900 674</a>.";
+          }).catch(function () { st.className = "form-status hero-status show warn";
+            st.innerHTML = "Something went wrong sending that. Please call <a href='tel:+61434900674'>0434 900 674</a> and we will sort your quote over the phone.";
+          }).finally(function () { btn.disabled = false; btn.textContent = "Get my cash offer"; });
+      });
+
 /* Christmas closure popup 2026 — auto-expires 6 Jan 2027. Remove after 6 Jan: delete this block (A2Z: end of assets/app.js; Neerabup: inline block in index.html; CBD: /assets/christmas-popup.js + script tag). */
 (function(){
   try{
@@ -1109,7 +1161,7 @@
   }catch(e){}
   function show(){
     if(document.getElementById('christmas-popup'))return;
-    var accent='#ff7a1a', dark='#14161a';
+    var accent='#f5c400', dark='#14161a';
     var wrap=document.createElement('div');
     wrap.id='christmas-popup';
     wrap.setAttribute('role','dialog'); wrap.setAttribute('aria-modal','true');
@@ -1118,13 +1170,13 @@
     wrap.innerHTML=
       '<div style="position:relative;max-width:460px;width:100%;background:#fff;border-radius:24px;padding:30px 26px 26px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.35);box-sizing:border-box;border-top:6px solid '+accent+'">'
       +'<button type="button" aria-label="Close" id="christmas-popup-close" style="position:absolute;top:10px;right:12px;border:0;background:#f1f1f1;color:#333;width:34px;height:34px;border-radius:50%;font-size:19px;line-height:1;cursor:pointer">&times;</button>'
-      +'<div style="display:inline-block;background:#14161a;color:#ff7a1a;font-weight:800;font-size:20px;letter-spacing:1px;padding:8px 18px;border-radius:999px;margin-bottom:4px">A2Z WRECKERS</div>'
+      +'<div style="display:inline-block;background:#14161a;color:#f5c400;font-weight:800;font-size:20px;letter-spacing:1px;padding:8px 18px;border-radius:999px;margin-bottom:4px">A2Z WRECKERS</div>'
       +'<div style="font-size:12px;letter-spacing:2.5px;font-weight:700;color:'+accent+';text-transform:uppercase;margin:6px 0 8px">&#127876; Season&rsquo;s Greetings &#127876;</div>'
       +'<h2 style="margin:0 0 10px;font-size:25px;line-height:1.25;color:'+dark+'">Merry Christmas &amp; Happy New Year<br>from A2Z Wreckers</h2><div style="font-size:17px;font-weight:700;color:'+dark+';margin:0 0 12px">Closed to the public<br>21 December &ndash; 5 January</div>'
       +'<p style="margin:0 0 12px;font-size:16px;line-height:1.55;color:#444">A2Z Wreckers will be closed to the public from <strong>Monday 21 December 2026</strong> and will reopen on <strong>Wednesday 6 January 2027</strong>.</p>'
       +'<p style="margin:0 0 20px;font-size:16px;line-height:1.55;color:#444">We are <strong>still attending calls and collecting cars</strong> throughout the break &mdash; so please don&rsquo;t hesitate to get in touch.</p>'
       +'<a href="tel:+61434900674" style="display:block;background:'+accent+';color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:14px 18px;border-radius:999px;margin-bottom:10px">Call 0434 900 674</a>'
-      +'<a href="#/contact" id="christmas-popup-quote" style="display:block;background:#fff;color:'+dark+';text-decoration:none;font-weight:700;font-size:16px;padding:13px 18px;border-radius:999px;border:2px solid '+dark+'">Request a Free Quote</a>'
+      +'<a href="/contact" id="christmas-popup-quote" style="display:block;background:#fff;color:'+dark+';text-decoration:none;font-weight:700;font-size:16px;padding:13px 18px;border-radius:999px;border:2px solid '+dark+'">Request a Free Quote</a>'
       +'<p style="margin:16px 0 0;font-size:13px;color:#888">Thank you for your support this year &mdash; we look forward to helping you in 2027!</p>'
       +'</div>';
     document.body.appendChild(wrap);

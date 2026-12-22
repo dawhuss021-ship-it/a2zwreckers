@@ -24,7 +24,23 @@ h1{line-height:1.2;font-size:2rem}h2{margin-top:1.8em}
 .cta a.alt{background:#f26522}
 footer{background:#221a12;color:#e8ddd2;padding:24px 20px;text-align:center}
 footer a{color:#fff}
-</style>
+
+      /* Yellow/black/white + hero form + sticky mobile bar (22 Dec 2026 brief) */
+      .btn-call,.hicon-call,.hero .where{color:#14161a}
+      .hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:34px;align-items:center}
+      @media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+      .hero-quote{background:var(--surface);color:var(--ink);border-radius:16px;padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+      .hero-quote h2{font-size:30px;margin-bottom:6px}.hero-quote p{color:var(--muted);font-size:15.5px;margin:0 0 14px}
+      .hero-quote form{display:grid;gap:10px}.hero-quote label{display:grid;gap:4px;font-weight:600;font-size:14.5px}
+      .hero-quote input,.hero-quote select{font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+      .sticky-bar{display:none}
+      @media(max-width:760px){.sticky-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bar-bg);border-top:2px solid var(--accent)}
+      .sticky-bar a,.sticky-bar button{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:10px;font:inherit;font-weight:800;text-decoration:none;cursor:pointer;border:0}
+      .sticky-call{background:var(--accent);color:#14161a}.sticky-quote{background:#fff;color:#14161a}
+      body{padding-bottom:82px}}
+      .heavy{background:#14161a;color:#fff;border-radius:16px;padding:30px}.heavy h2{color:#f5c400}.heavy p{color:#e8eaee;max-width:70ch}
+      .review-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}.stars{color:#b58900;font-size:26px;letter-spacing:3px}
+    </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Can I sell an unregistered car in Kelmscott or Maddington?","acceptedAnswer":{"@type":"Answer","text":"Yes. A2Z Wreckers buys unregistered, damaged and not-running cars across Kelmscott, Maddington and Perth's south-east, pays cash on pickup and tows free. The car does not need to start, roll or have keys."}},
@@ -74,5 +90,5 @@ footer a{color:#fff}
 <p>No. A2Z Wreckers is a removal and wrecking service only — we buy and collect whole vehicles and scrap; we do not sell parts to the public.</p>
 </main>
 <footer>A2Z Wreckers — Norman Rd, Cardup WA. Open Mon–Sat 7am–7pm, closed Sundays. <a href="tel:+61434900674">0434 900 674</a> · <a href="/">Home</a> · <a href="/services">Services</a> · <a href="/areas">Areas</a></footer>
-</body>
+<div class="sticky-bar"><a class="sticky-call" href="tel:+61434900674">Call 0434 900 674</a><button class="sticky-quote" type="button" data-open-form>Get a Quote</button></div></body>
 </html>
